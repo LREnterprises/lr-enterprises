@@ -1,0 +1,414 @@
+LR.jpeg
+
+Act as a senior React developer and UI/UX designer. Build a **professional agricultural export company website** for: ...
+
+Pasted
+build a website   And i HAVE ATTACHED MY LOGO
+
+I'll build a professional agricultural export website for LR ENTERPRISES with React Router, custom components, and a premium design aesthetic.
+
+Plan
+Install react-router-dom dependency
+Configure Tailwind with brand colors and Google Fonts
+Create product data file with all products
+Build reusable components (Navbar, Footer, HeroSection, etc.)
+Create Home page with hero section and company intro
+Create About page with mission and vision
+Create Products page with product grid and detail pages
+Create Quality, Markets, and Company Profile pages
+Create Contact page with contact information
+Set up React Router and navigation
+Run build to ensure production readiness
+You've hit today's free limit
+Come back tomorrow for more, or upgrade to keep going without interruptions.
+
+Upgrade
+
+300K daily tokens remaining.
+
+Switch to Pro for 33x more usage
+
+Clear
+Update
+build a website   And i HAVE ATTACHED MY LOGO
+
+
+Sonnet 4.5
+
+Select
+
+Plan
+
+/
+Pasted Content
+370 lines • 6,397 characters
+Act as a senior React developer and UI/UX designer.
+
+Build a **professional agricultural export company website** for:
+
+LR ENTERPRISES
+
+Tech Stack:
+ReactJS
+Tailwind CSS
+JavaScript
+React Router
+
+The website must be **fully responsive and production ready**.
+
+IMPORTANT:
+Do NOT generate plain HTML pages.
+Generate a proper **React project with components and folder structure**.
+
+The website must allow **adding product images for each product individually**.
+
+---
+
+# BRAND IDENTITY
+
+Company Name:
+LR ENTERPRISES
+
+Tagline:
+From Indian Soil to Global Tables
+
+Theme Colors:
+Royal Blue #0a1f44
+Deep Blue #08162e
+Gold #c6a646
+
+Fonts:
+Headings → Playfair Display
+Body → Poppins
+
+Design Style:
+Premium
+Professional
+Export business website
+Clean and corporate layout
+
+---
+
+# WEBSITE STRUCTURE
+
+Create these pages using React Router:
+
+Home
+About
+Products
+Quality
+Markets
+Company Profile
+Contact
+
+---
+
+# NAVIGATION BAR
+
+Menu items:
+
+Home
+About
+Products
+Quality
+Markets
+Contact
+
+Right side CTA button:
+
+CALL NOW
+
+Phone link:
+
+tel:+917676157942
+
+---
+
+# HOME PAGE
+
+Hero Section
+
+Title:
+LR ENTERPRISES
+
+Subtitle:
+From Indian Soil to Global Tables
+
+Description:
+Delivering high-quality Indian agricultural products including jaggery, rice, grains, coconut, banana and spices to international markets with reliable sourcing and export-grade quality.
+
+Buttons:
+
+View Products
+Call Now
+
+---
+
+# COMPANY INTRODUCTION
+
+LR ENTERPRISES is an emerging export company based in India focused on supplying high-quality agricultural products such as jaggery, rice, grains, banana, coconut and spices to international markets.
+
+Our goal is to connect the richness of Indian agriculture with global demand by delivering products that meet international quality and safety standards.
+
+We work closely with trusted farmers and suppliers to ensure authentic sourcing, strict quality control and reliable logistics.
+
+---
+
+# MISSION
+
+Our mission is to deliver high-quality Indian agricultural products such as jaggery, rice, banana, coconut and spices to international markets by maintaining strong quality standards, reliable logistics and transparent business practices.
+
+We aim to connect Indian farmers and producers with global buyers while ensuring fair value and sustainable trade relationships.
+
+---
+
+# VISION
+
+Our vision is to become a trusted global export brand representing the richness and authenticity of Indian agricultural products.
+
+We aim to expand into international markets, build long-term partnerships with buyers and promote India as a leading source of natural and high-quality food products.
+
+---
+
+# WHY CHOOSE LR ENTERPRISES
+
+Strong supplier network
+Export-grade product quality
+Competitive pricing
+Professional business practices
+Reliable shipment coordination
+Long-term partnership approach
+
+---
+
+# OUR EXPORT PROCESS
+
+Step 1 – Sourcing from trusted farmers
+Step 2 – Quality inspection and grading
+Step 3 – Hygienic packaging
+Step 4 – Export documentation
+Step 5 – International shipment
+
+---
+
+# PRODUCTS PAGE
+
+Display products with image cards.
+
+Each product card must show:
+
+image
+product name
+short description
+
+Clicking a product should open a **Product Details Page**.
+
+---
+
+# PRODUCT CATEGORIES
+
+Jaggery
+Rice
+Coconut and Coconut Products
+Banana and Banana Products
+Full Grains and Grain Splits
+Indian Spices
+
+---
+
+# PRODUCT DETAILS PAGE
+
+Each product page should show:
+
+Product image gallery
+Description
+Packaging options
+Export quality information
+
+Images must be loaded from:
+
+/public/products/
+
+Example:
+
+/products/jaggery.jpg
+/products/rice.jpg
+/products/spices.jpg
+
+---
+
+# PRODUCTS CONTENT
+
+Jaggery
+Natural traditional sweetener widely used in global markets available in powder and cube forms with export-grade packaging.
+
+Rice
+Premium Indian rice varieties including basmati and non-basmati suitable for international trade.
+
+Coconut Products
+Fresh coconut
+Tender coconut
+Coconut shell products
+Coconut fiber and coir products
+
+Banana Products
+Raw banana
+Fresh banana
+Banana powder
+Banana leaves used for packaging and culinary purposes
+
+Full Grains and Grain Splits
+Whole grains
+Unsplit grains
+Grain splits processed for export markets
+
+Indian Spices
+Ginger
+Turmeric
+Saffron
+Bay leaves
+Curry leaves
+Pepper
+Cloves
+Cardamom
+Cinnamon
+Nutmeg
+Star anise
+Cumin seeds
+Coriander seeds
+Fennel seeds
+
+---
+
+# QUALITY PAGE
+
+Explain quality assurance process.
+
+Content:
+
+LR ENTERPRISES follows strict sourcing and quality inspection procedures to ensure all products meet international export standards.
+
+Our quality process includes:
+
+Sourcing from trusted suppliers
+Product inspection and grading
+Hygienic processing and packaging
+Compliance with export documentation
+Reliable shipment handling
+
+---
+
+# MARKETS PAGE
+
+Display target international markets.
+
+Target Markets:
+
+UAE
+Gulf Countries
+USA
+Canada
+UK
+Australia
+Asia
+Europe
+
+Include a world map or country icons.
+
+---
+
+# COMPANY PROFILE PAGE
+
+Allow buyers to download the company profile PDF.
+
+Button:
+
+Download Company Profile
+
+---
+
+# CONTACT PAGE
+
+Do NOT create a contact form.
+
+Display contact information as cards.
+
+Call Now
++91 7676157942
+
+Email
+[lrenterprisesmysore@gmail.com](mailto:lrenterprisesmysore@gmail.com)
+
+Location
+Saraswathipuram
+Mysuru, Karnataka 570009
+India
+
+LinkedIn button
+
+Optional WhatsApp button.
+
+---
+
+# PRODUCT IMAGE SYSTEM
+
+Create a folder structure for product images.
+
+public/products/
+
+Example images:
+
+jaggery.jpg
+rice.jpg
+coconut.jpg
+banana.jpg
+spices.jpg
+
+Each product page should load its image dynamically.
+
+---
+
+# COMPONENT STRUCTURE
+
+Navbar.jsx
+Footer.jsx
+HeroSection.jsx
+ProductCard.jsx
+ProductGrid.jsx
+SectionTitle.jsx
+
+---
+
+# PROJECT STRUCTURE
+
+src
+components
+pages
+data
+assets
+products
+
+data/products.js
+
+Example:
+
+export const products = [
+{
+name: "Jaggery",
+image: "/products/jaggery.jpg",
+description: "Natural traditional sweetener used globally"
+}
+]
+
+---
+
+# FOOTER
+
+LR ENTERPRISES
+Agricultural Export Company
+
+Phone: +91 7676157942
+Email: [lrenterprisesmysore@gmail.com](mailto:lrenterprisesmysore@gmail.com)
+
+© 2026 LR ENTERPRISES
+
