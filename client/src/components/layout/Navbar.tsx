@@ -2,7 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import logo from "@assets/LR_1773216764709.jpeg";
+import logo from "@assets/LR_1773216764709.png";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -41,23 +41,23 @@ export default function Navbar() {
         "fixed top-0 w-full z-50 transition-all duration-300",
         scrolled
           ? "bg-white shadow-lg shadow-black/5 py-3"
-          : "bg-white/95 backdrop-blur-md py-4"
+          : "bg-white/95 backdrop-blur-md py-4",
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
-            <img 
-              src={logo} 
-              alt="LR Enterprises Logo" 
-              className="h-12 w-auto object-contain drop-shadow-sm group-hover:scale-105 transition-transform duration-300"
+            <img
+              src={logo}
+              alt="LR Enterprises Logo"
+              className="h-16 w-auto object-contain drop-shadow-sm group-hover:scale-120 transition-transform duration-300"
             />
             <div className="hidden sm:flex flex-col">
               <span className="font-display font-bold text-xl leading-none text-primary tracking-wide">
                 LR ENTERPRISES
               </span>
               <span className="text-[10px] text-gold font-medium uppercase tracking-widest mt-1">
-                Global Export Quality
+                Naturally Grown, Globally Delivered
               </span>
             </div>
           </Link>
@@ -70,7 +70,9 @@ export default function Navbar() {
                 href={link.href}
                 className={cn(
                   "font-medium text-sm transition-colors duration-200 relative group",
-                  location === link.href ? "text-gold" : "text-primary hover:text-gold"
+                  location === link.href
+                    ? "text-gold"
+                    : "text-primary hover:text-gold",
                 )}
               >
                 {link.name}
@@ -119,7 +121,7 @@ export default function Navbar() {
                     "px-4 py-3 rounded-xl font-medium transition-colors",
                     location === link.href
                       ? "bg-primary/5 text-primary"
-                      : "text-gray-600 hover:bg-gray-50 hover:text-primary"
+                      : "text-gray-600 hover:bg-gray-50 hover:text-primary",
                   )}
                 >
                   {link.name}
